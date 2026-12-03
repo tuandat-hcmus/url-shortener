@@ -95,7 +95,7 @@ func TestRedirect(t *testing.T) {
 				mockRedis.Set(ctx, "abc123", "http://example.com", 0)
 				return mockRedis
 			},
-			expectedStatus:   http.StatusMovedPermanently,
+			expectedStatus:   http.StatusFound,
 			expectedLocation: "http://example.com",
 		},
 	}

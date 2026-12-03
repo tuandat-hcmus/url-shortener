@@ -8,6 +8,7 @@ type Config struct {
 	Port        int    `envconfig:"PORT" default:"8080"`
 	CodeLength  int    `envconfig:"CODE_LENGTH" default:"7"`
 	LogLevel    string `envconfig:"LOG_LEVEL" default:"info"`
+	BasePath    string `envconfig:"APP_BASE_PATH"`
 }
 
 func NewConfig() (*Config, error) {

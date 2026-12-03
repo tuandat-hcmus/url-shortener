@@ -115,7 +115,7 @@ func TestRedirect(t *testing.T) {
 				)
 				ctx.Params = gin.Params{{Key: "code", Value: "abc123"}}
 			},
-			expectedStatus: http.StatusMovedPermanently,
+			expectedStatus: http.StatusFound,
 			expectedUrl:    "http://example.com",
 		},
 		{
