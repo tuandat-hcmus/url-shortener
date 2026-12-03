@@ -42,8 +42,8 @@
                     }
                 ],
                 "responses": {
-                    "301": {
-                        "description": "Moved Permanently"
+                    "302": {
+                        "description": "Found"
                     },
                     "400": {
                         "description": "Bad Request",

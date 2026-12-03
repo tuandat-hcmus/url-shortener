@@ -50,6 +50,7 @@ func (s *shortenURL) CreateShortURL(ctx context.Context, url string, expTime tim
 
 var ErrUrlNotFound = errors.New("URL not found")
 
+// GetUrlFromCode retrieves the original URL from the given short code
 func (s *shortenURL) GetUrlFromCode(ctx context.Context, code string) (string, error) {
 	url, err := s.r.GetURL(ctx, code)
 	if err != nil {
