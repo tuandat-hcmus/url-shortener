@@ -17,7 +17,7 @@ var (
 		Details: nil,
 	}
 	InputErrResponse = Message{
-		Message: "Invalid input",
+		Message: "Invalid Input",
 		Details: nil,
 	}
 )
