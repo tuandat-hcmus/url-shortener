@@ -56,7 +56,7 @@ func TestCreateShortURL(t *testing.T) {
 				return svc_mock.NewShortenURL(t) // No need to set up any expectations for this test case
 			},
 			expectedStatus: http.StatusBadRequest,
-			expectedBody:   `{"error":"Invalid Request"}`,
+			expectedBody:   `{"message":"Invalid Input"}`,
 		},
 		{
 			name: "service error",
@@ -73,7 +73,7 @@ func TestCreateShortURL(t *testing.T) {
 				return svcMock
 			},
 			expectedStatus: http.StatusInternalServerError,
-			expectedBody:   `{"error":"Internal Server Error"}`,
+			expectedBody:   `{"message":"Internal Server Error"}`,
 		},
 	}
 	for _, tc := range testCases {
